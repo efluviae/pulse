@@ -1,0 +1,153 @@
+/* nav--open styles */
+
+.nav--open {
+  .nav__menu {
+  opacity: 1;
+  pointer-events: auto;
+  }
+
+  .line-1 {
+  transform: rotate(-45deg) translate(-8px, 8px);
+  }
+
+  .line-2 {
+  opacity: 0
+  }
+
+  .line-3 {
+  transform: rotate(45deg) translate(-5px, -7px);
+  }
+
+  .nav__menu li {
+  opacity: 1;
+  transform: translateY(0);
+  transition: .55s cubic-bezier(.645,.045,.355,1);
+  }
+
+  .nav__menu li:first-of-type {
+    transition-delay: .3s;
+  }
+
+  .nav__menu li:nth-of-type(2) {
+    transition-delay: .4s;
+  }
+
+  .nav__menu li:nth-of-type(3) {
+    transition-delay: .5s;
+  }
+
+  .nav__menu li:nth-of-type(4) {
+    transition-delay: .6s;
+  }
+
+  .nav__menu li:nth-of-type(5) {
+    transition-delay: .7s;
+  }
+
+  .nav__menu li:nth-of-type(6) {
+    transition-delay: .8s;
+}
+
+  .nav__menu li:nth-of-type(7) {
+    transition-delay: .9s;
+  }
+
+}
+
+/* nav--open styles end */
+
+/* mobile nav */
+.nav {
+  background-color: var(--color-white);
+  border-bottom: var(--color-grey) solid 1px;
+}
+
+.nav__toggle {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.nav .container {
+  display: flex;
+  justify-content: space-between;
+  padding-block: var(--spacing-s);
+}
+
+.line-1, .line-2, .line-3 {
+  width: 32px;
+  height: 2px;
+  background-color: var(--color-dark-green);
+  margin: 8px;
+  transition: .3s ease-in-out;
+}
+
+.nav__menu {
+  opacity: 0;
+  background-color: var(--color-light-green);
+  position: fixed;
+  top: 87px;
+  height: 100%;
+  width: calc(100% - 48px);
+  pointer-events: none;
+  transition: .3s ease-in-out .3s;
+  overflow: hidden;
+}
+
+.nav__menu li {
+  opacity: 0;
+  font-size: 36px;
+  transform: translateY(10px);
+  transition: .15s ease-in-out;
+  will-change: opacity, transform;
+}
+
+.nav__list {
+  padding: 0;
+}
+
+.nav__list li {
+  list-style: none;
+  padding-block: var(--spacing-xxs);
+}
+
+.link--cta {
+  margin-top: 16px;
+  position: relative
+}
+
+.link--cta:hover {
+  top: -4px;
+  right: -4px;
+}
+
+/* movile nav end */
+
+/* desktop nav */
+
+.nav__menu--desktop {
+  display: none;
+}
+
+.nav__list--desktop {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+@media (min-width: 1200px) {
+  .nav {
+    background-color: transparent;
+    border: none;
+  }
+
+  .nav .container {
+    padding-block: 48px;
+  }
+  
+  .nav__menu--desktop {
+    display: block;
+  }
+}
+
+/* desktop nav end */

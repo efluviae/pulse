@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pulse</title>
+
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="components/molecules/nav/nav.css">
+  <link rel="stylesheet" href="components/molecules/intro/intro.css">
+  <link rel="stylesheet" href="components/organisms/pricing/pricing.css">
+  <link rel="stylesheet" href="components/molecules/quote/quote.css">
+  <link rel="stylesheet" href="components/molecules/faq/faq.css">
+  <link rel="stylesheet" href="components/molecules/footer/footer.css">
+  
+  <script defer src="components/molecules/nav/nav.js"></script>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="container">
+        <a href="/"><img class="nav__logo" alt="Home" src="images/pulse-logo.svg"></a>
+
+        <button class="nav__toggle hide-on-desktop">
+          <div class="line-1"></div>
+          <div class="line-2"></div>
+          <div class="line-3"></div>
+        </button>
+
+        <div class="nav__menu hide-on-desktop">
+          <ul class="nav__list">
+            <li><a class="link bold" href="/features">Features</a></li>
+            <li><a class="link bold" href="/customer-stories">Customer Stories</a></li>
+            <li><a class="link bold" href="/pricing">Pricing</a></li>
+            <li><a class="link bold" href="/blog">Blog</a></li>
+            <li><a class="link bold" href="/contact">Contact</a></li>
+            <li><a class="link bold" href="/support">Support</a></li>
+            <li><a class="btn--gradient link--cta link fit-content color--green-black bold" href="/signup">Sign Up</a></li>
+          </ul>
+        </div>
+
+        <div class="nav__menu--desktop">
+          <ul class="nav__list--desktop">
+            <li><a class="link bold" href="/features">Features</a></li>
+            <li><a class="link bold" href="/customer-stories">Customer Stories</a></li>
+            <li><a class="link bold" href="/pricing">Pricing</a></li>
+            <li><a class="link bold" href="/blog">Blog</a></li>
+            <li><a class="link bold" href="/contact">Contact</a></li>
+            <li><a class="link bold" href="/support">Support</a></li>
+            <li><a class="btn--outline link--cta link--dark-green bold" href="/signup">Sign Up</a></li>
+          </ul>
+        </div>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="intro container">
+        <h1 class="heading--l">Try Pulse free for 30 days.</h1>
+        <p class="text--m leading--large">See why Pulse is the best way to monitor your cash flow. Sign up for any plan and try Pulse absolutely free for 30 days.</p>
+    </section>
+
+    <section class="pricing container">
+      <div class="basics">
+        <p class="color--dark-green bold text--l leading--tight">These are what we call the Pulse Basics. They're what every customer gets.</p>
+        <ul class="basics__list color--dark-grey leading--large">
+          <li>Manage cash flow on a daily, weekly, monthly or yearly basis</li>
+          <li>Forecast growth with recurring income or expenses that scale automatically</li>
+          <li>Works with any currency</li>
+          <li>See Money In and Money Out, categorize transactions, and run helpful reports</li>
+          <li>Toggle entries and accounts on and off to game out different scenarios</li>
+        </ul>
+        <p class="color--dark-grey leading--large">Just need the Pulse Basics? <br> 
+          <a href="/" class="link--black">Get them now</a> for $29 per month.
+        </p>
+      </div>
+
+      <div class="rec-card bg--white">
+        <div class="rec-card__banner bg--dark-green color--white uppercase text--xxs bold">
+          Recommended
+        </div>
+        <div class="rec-card__content">
+          <div class="rec-card__title">
+            <h2 class="heading--m color--dark-green">Small Business Plan</h2>
+            <p class="text--l color--light-grey">$59 per month</p>
+          </div>
+          <div class="rec-card__text">
+            <p class="color--dark-grey uppercase text--xxs bold spacing-wide">You get Pulse Basics, plus:</p>
+            <ul class="rec-card__list color--dark-grey">
+              <li>Manage cash flow across multiple financial accounts</li>
+              <li>Invite your investors, book keeper, or management team to see reports or manage cash flow</li>
+              <li>Integrate with QuickBooks Online for more accurate cash flow</li>
+              <li>Track your actual cash flow alongside your projected cash flow</li>
+            </ul>
+          </div>
+          <div class="rec-card__btn">
+            <a href="/" class="btn link--green-black bold text--l">Sign Up Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="extra-card bg--white">
+        <div class="extra-card__banner bg--lighter-grey color--dark-grey text--xs">
+          Complex business with multiple financial accounts, currencies, or auditing needs?
+        </div>
+
+        <div class="extra-card__content">
+          <div class="extra-card__title">
+            <h2 class="heading--m color--dark-green">Unlock Extra Features</h2>
+            <p class="text--l color--light-grey">$89 per month</p>
+          </div>
+          <div class="extra-card__text">
+            <p class="color--dark-grey uppercase text--xxs bold spacing-wide">Get it All, plus:</p>
+            <ul class="extra-card__list color--dark-grey leading--tight">
+              <li>Manage cash flow across unlimited financial accounts</li>
+              <li>Convert to any currency for localized cash flow reporting and projections</li>
+              <li>Attach invoices or contracts to your cash flow entries for accountability and auditing</li>
+            </ul>
+          </div>
+          <div class="extra-card__btn">
+            <a href="/" class="btn link--green-black bold text--l">Try Premium</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="quote container">
+      <img src="/images/subvert-avatar.png" alt="Subvert Avatar">
+      <p class="quote__text text--xl">“Pulse is worth every penny because it empowers business owners with critical financial insight and knowledge.”</p>
+      <p class="quote__author text--xxs color--dark-green uppercase bold">Subvert Marketing, Inc.</p>
+    </section>
+
+    <section class="faq bg--white">
+      <div class="faq__content container">
+        <h2 class="color--black">FAQ</h2>
+
+        <div class="faq__blocks">
+          <div class="faq__block">
+            <h3>How does the 30-day free trial work?</h3>
+            <p class="text--m color--dark-grey leading--large">You can use Pulse absolutely free for 30 days. After 30 days, we will charge the credit card you used when you signed up. If you choose to cancel your account before your trial ends, your card will not be charged.</p>
+          </div>
+  
+          <div class="faq__block">
+            <h3>If I upgrade an existing account, do i get another free trial?</h3>
+            <p class="text--m color--dark-grey leading--large">Brand new accounts are the only ones eligible for a 30-day free trial. If you upgrade an existing account, your credit card will be billed the new amount on the date of your next billing cycle.</p>
+          </div>
+          
+          <div class="faq__block">
+            <h3>What is a “Financial Account”?</h3>
+            <p class="text--m color--dark-grey leading--large">Financial Accounts are a grouping of income and expense items that can be used for tracking or reporting purposes.</p> 
+            <br>
+            <p class="text--m color--dark-grey leading--large">They’re designed to be flexible and can be used to differentiate between bank accounts, companies, individuals or between personal and business entries.</p>
+          </div>
+  
+          <div class="faq__block">
+            <h3>Do I have to commit to a long-term contract?</h3>
+            <p class="text--m color--dark-grey leading--large">No. There is no contract when you use Pulse, other than agreeing to our Terms of Service.</p>
+          </div>
+  
+          <div class="faq__block">
+            <h3>Will I be able to cancel my account if I don’t use Pulse?</h3>
+            <p class="text--m color--dark-grey leading--large">Yes – you can cancel your account at any time. To cancel your account, go to your billing page and click on “Please cancel my account” at the bottom of the page. The account owner is the only one who can cancel an account. An email request to delete an account is not considered cancellation.</p> 
+          </div>
+  
+          <div class="faq__block">
+            <h3>What types of payments do you accept?</h3>
+            <p class="text--m color--dark-grey leading--large">We accept payments made online using Visa, Mastercard, Discover, and American Express.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer bg--black">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__cta">
+            <a href="/"><img class="footer__logo" alt="Home" src="images/pulse-logo.svg"></a>
+            <a href="/" class="footer__btn btn--gradient link--cta text--s link--green-black bold">Sign Up for a Free 30-Day Trial</a>
+          </div>
+
+          <div class="footer__links">
+            <ul class="footer__list">
+              <li class="color--white bold">Product</li>
+              <li><a href="/" class="link--green">Features</a></li>
+              <li><a href="/" class="link--green">Pricing</a></li>
+              <li><a href="/" class="link--green">Sign Up</a></li>
+            </ul>
+  
+            <ul class="footer__list">
+              <li class="color--white bold">Company</li>
+              <li><a href="/" class="link--green">Customer Stories</a></li>
+              <li><a href="/" class="link--green">About</a></li>
+              <li><a href="/" class="link--green">Contact</a></li>
+            </ul>
+  
+            <ul class="footer__list">
+              <li class="color--white bold">Resources</li>
+              <li><a href="/" class="link--green">Support</a></li>
+              <li><a href="/" class="link--green">Blog</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="footer__copyright">
+          <p class="text--xxs color--light-grey leading--large"> ©2019 Pulseapp.com, Inc. All Rights Reserved | <a href="" class="link--light-grey">Terms of Use</a> | <a href="" class="link--light-grey">Privacy Policy</a> | <a href="" class="link--light-grey">EU Privacy</a> 
+          <br>
+          Pulse is made by <a href="" class="link--light-grey">Simple Focus</a>. We also make <a href="" class="link--light-grey">Ballpark</a>, <a href="" class="link--light-grey">Sifter</a>, and <a href="" class="link--light-grey">Curated</a>.</p>
+        </div>  
+      </div>
+    </footer>
+  </main>
+  
+ 
+
+</body>
+
+</html>

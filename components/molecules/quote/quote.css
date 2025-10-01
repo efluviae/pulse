@@ -1,0 +1,28 @@
+.quote {
+    padding: 48px 0;
+    text-align: center;
+
+    .quote__text {
+        margin: 0 auto;
+        padding: 16px 0;
+    }   
+    
+    .quote__author {
+        padding-block-start: 0;
+        margin: 0;
+        letter-spacing: 1px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .quote {
+        padding-block: 96px;
+        
+    }
+
+    .quote__text {
+        max-width: 53ch;
+        margin: 0 auto;
+    }
+}
+

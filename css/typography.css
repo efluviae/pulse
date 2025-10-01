@@ -1,0 +1,137 @@
+/* work-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/work-sans-v19-latin-regular.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* work-sans-700 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Work Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/work-sans-v19-latin-700.woff2') format('woff2');
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+body {
+  font-family: "Work Sans", Helvetica, Arial, sans-serif;
+}
+
+h1,
+h2 {
+  letter-spacing: -2px;
+}
+
+h1 {
+  font-size: 48px;
+
+  @media (min-width: 768px) {
+    font-size: 60px;
+  }
+}
+
+h2 {
+  margin: 0;
+}
+
+h3 {
+  font-size: 20px;
+  margin: 0;
+}
+
+@layer font-size {
+  .heading--m {
+    font-size: 36px;
+  }
+
+  .heading--l {
+    font-size: 48px;
+  }  
+
+  .text--xxs {
+    font-size: 12px;
+  }
+
+  .text--xs {
+    font-size: 14px;
+  }
+
+  .text--s {
+    font-size: 16px;
+  }
+
+  .text--m {
+    font-size: 18px;
+  }
+
+  .text--l {
+    font-size: 20px;
+  }
+
+  .text--xl {
+    font-size: 24px;
+    line-height: 1.5;
+  }
+}
+
+@layer leading {
+  .leading--none {
+    line-height: 1;
+  }
+
+  .leading--tight {
+    line-height: 1.15;
+  }
+
+  .leading--large {
+    line-height: 1.5;
+  }
+}
+
+@layer text-transform {
+  .uppercase {
+    text-transform: uppercase;
+  }
+
+  .bold {
+    font-weight: 700;
+  }
+}
+
+@layer color-transform {
+  .color--black {
+    color: var(--color-black);
+  }
+
+  .color--green-black {
+    color: var(--color-green-black);
+  }
+
+  .color--dark-green {
+    color: var(--color-dark-green);
+  }
+
+  .color--light-grey {
+    color: var(--color-light-grey);
+  }
+
+  .color--grey {
+    color: var(--color-grey);
+  }
+
+  .color--dark-grey {
+    color: var(--color-dark-grey);
+  }
+
+  .color--white {
+    color: var(--color-white);
+  }
+}
+

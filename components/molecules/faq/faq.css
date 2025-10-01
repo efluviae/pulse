@@ -1,0 +1,40 @@
+.faq {
+    border-block-start: 1px solid #d6dae5;
+}
+
+.faq__content {
+    padding: 48px 0 32px 0;
+
+    h2 {
+        margin-block-end: 16px;
+        font-size: 36px;
+    }
+}
+
+.faq__block {
+    padding: 24px 0;
+
+    p {
+        margin: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    .faq__content {
+        padding: 96px 24px 32px 24px;
+
+        h2 {
+            font-size: 48px;
+        }
+    }
+    
+    .faq__blocks {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .faq__block {
+        max-width: 50%;
+        padding: 24px 16px 24px 0;
+    }
+}
